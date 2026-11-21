@@ -108,3 +108,8 @@ If a secret is accidentally committed, removing the file in a later commit is no
 ## Next infrastructure milestone
 
 The intended next layer is a local service with SQLite, encryption for sensitive fields, a Context Inbox for source review, real provider authorization, and model adapters governed by Session Contracts.
+
+
+## Public presentation
+
+https://simple-minds-studios.github.io/agent-skills/
