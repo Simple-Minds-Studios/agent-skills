@@ -113,3 +113,7 @@ The intended next layer is a local service with SQLite, encryption for sensitive
 ## Public presentation
 
 https://simple-minds-studios.github.io/agent-skills/
+
+## Studio website
+
+[Simple Minds Studios](https://simplemindsstudios.com/)
